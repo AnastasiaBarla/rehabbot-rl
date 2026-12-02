@@ -1,0 +1,157 @@
+{
+  "started": "2026-12-02T19:24:27.401673+00:00",
+  "status": "completed",
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "executable": "/home/anastasia/miniforge3/envs/rehabbot/bin/python",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "git_commit": "03c170591dab528bc17daeca58066acb2ba1ab26",
+  "git_status": " M rehabbot/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/rehab_reach_v0.cpython-310.pyc\n?? .vscode/\n?? coursework/rehabbot_learning_check.py\n?? coursework/rehabbot_learning_check.py:Zone.Identifier\n?? coursework/rehabbot_pilot.py:Zone.Identifier\n?? coursework/runs/sac-learning-check-seed0-20261202-192427-393980/\n",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.14.1",
+    "gymnasium": "0.29.1",
+    "mujoco": "3.2.7",
+    "stable-baselines3": "2.3.0"
+  },
+  "limitations": [
+    "Original environment reset reseeds global NumPy with None on automatic resets; recorded seeds do not guarantee identical reruns. This pilot leaves it unchanged.",
+    "Short-run timing is only an estimate of longer-run timing.",
+    "This single-seed intermediate run does not establish reproduction success.",
+    "Defaults/settings recovered from a saved model do not establish Figure 4 provenance.",
+    "Intermediate models can be evaluated; only the final model has a matching replay buffer. Continuation would start a new episode and is not a bit-exact mid-episode restoration."
+  ],
+  "runner_source_sha256": "71a3304aef28c53cba81a6a3381d2a49c224efd1469d3b09ed06c66c45f9769f",
+  "checkpoint_directory": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980",
+  "checkpoints": [
+    {
+      "training_steps": 25000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/model_step_25000.zip",
+      "final": false
+    },
+    {
+      "training_steps": 50000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/model_step_50000.zip",
+      "final": false
+    },
+    {
+      "training_steps": 75000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/model_step_75000.zip",
+      "final": false
+    },
+    {
+      "training_steps": 100000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/model_step_100000.zip",
+      "final": false
+    },
+    {
+      "training_steps": 100000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/model_step_100000.zip",
+      "final": true,
+      "replay_buffer": "/home/anastasia/rehabbot-checkpoints/sac-learning-check-seed0-20261202-192427-393980/replay_buffer_final.pkl"
+    }
+  ],
+  "environment_source": "/home/anastasia/projects/rehabbot/rehabbot/envs/rehab_reach_v0.py",
+  "environment_source_sha256": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+  "evaluations": [
+    {
+      "training_steps": 0,
+      "mean_return": -421.4102843266937,
+      "sd_across_episodes": 166.43160424572056,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.207785774000513
+    },
+    {
+      "training_steps": 10000,
+      "mean_return": -527.2949014042676,
+      "sd_across_episodes": 273.89963942638616,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.045340565000515
+    },
+    {
+      "training_steps": 20000,
+      "mean_return": -701.813604908291,
+      "sd_across_episodes": 331.6128307171337,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.034170887000073
+    },
+    {
+      "training_steps": 30000,
+      "mean_return": -692.3808741580879,
+      "sd_across_episodes": 262.12711769664907,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9806032179985777
+    },
+    {
+      "training_steps": 40000,
+      "mean_return": -324.67768898610353,
+      "sd_across_episodes": 102.24452933546415,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.053512241000135
+    },
+    {
+      "training_steps": 50000,
+      "mean_return": -298.64064099352504,
+      "sd_across_episodes": 90.761231658514,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.146314880999853
+    },
+    {
+      "training_steps": 60000,
+      "mean_return": -256.4407702578129,
+      "sd_across_episodes": 23.68669741313099,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9804688199983502
+    },
+    {
+      "training_steps": 70000,
+      "mean_return": -339.6884691580875,
+      "sd_across_episodes": 160.6896689934843,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9420393920008792
+    },
+    {
+      "training_steps": 80000,
+      "mean_return": -286.3973788571945,
+      "sd_across_episodes": 139.5279736777583,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9722311419973266
+    },
+    {
+      "training_steps": 90000,
+      "mean_return": -231.50686964607613,
+      "sd_across_episodes": 30.585241474368367,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.1297625080005673
+    },
+    {
+      "training_steps": 100000,
+      "mean_return": -218.0155417260982,
+      "sd_across_episodes": 27.397725761419377,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9210946180028259
+    }
+  ],
+  "actual_training_steps": 100000,
+  "train_seconds_excluding_evaluation": 1123.2681015270027,
+  "evaluation_seconds": 22.413324045999616,
+  "checkpoint_seconds": 0.5808351430023322,
+  "approximate_hours_one_seed_eval_every_10k": {
+    "100000": 0.3182448404369451,
+    "200000": 0.6359236878424256,
+    "1000000": 3.177354467086269
+  },
+  "wall_clock_seconds": 1148.098982298001,
+  "finished": "2026-12-02T19:42:27.941805+00:00"
+}

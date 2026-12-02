@@ -1,0 +1,61 @@
+{
+  "started": "2026-12-02T18:45:27.908478+00:00",
+  "status": "completed",
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "executable": "/home/anastasia/miniforge3/envs/rehabbot/bin/python",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "git_commit": "9d694e57876e707bab81dc7ff8554094da0c6b36",
+  "git_status": " M rehabbot/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/rehab_reach_v0.cpython-310.pyc\n?? .vscode/\n?? coursework/rehabbot_pilot.py\n?? coursework/rehabbot_pilot.py:Zone.Identifier\n?? coursework/runs/\n",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.14.1",
+    "gymnasium": "0.29.1",
+    "mujoco": "3.2.7",
+    "stable-baselines3": "2.3.0"
+  },
+  "limitations": [
+    "Original environment reset reseeds global NumPy with None on automatic resets; recorded seeds do not guarantee identical reruns. This pilot leaves it unchanged.",
+    "Short-run timing is only an estimate of longer-run timing.",
+    "10,000 steps need not be enough to learn; no reproduction success is claimed.",
+    "Defaults/settings recovered from a saved model do not establish Figure 4 provenance."
+  ],
+  "environment_source": "/home/anastasia/projects/rehabbot/rehabbot/envs/rehab_reach_v0.py",
+  "environment_source_sha256": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+  "actual_training_steps": 10000,
+  "train_seconds_excluding_evaluation": 107.75535072099956,
+  "evaluation_seconds": 5.959408548002102,
+  "evaluations": [
+    {
+      "training_steps": 0,
+      "mean_return": -421.4102843266937,
+      "sd_across_episodes": 166.43160424572056,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.0260297560016625
+    },
+    {
+      "training_steps": 5000,
+      "mean_return": -494.31487473577334,
+      "sd_across_episodes": 338.7447584651496,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 2.0287977990010404
+    },
+    {
+      "training_steps": 10000,
+      "mean_return": -527.2855910995527,
+      "sd_across_episodes": 347.37795428769033,
+      "successful_episodes": 0,
+      "episodes": 5,
+      "seconds": 1.9045809929993993
+    }
+  ],
+  "approximate_hours_one_seed_eval_every_10k": {
+    "100000": 0.30539018663500095,
+    "200000": 0.6102285761822238,
+    "1000000": 3.0489356925600073
+  },
+  "wall_clock_seconds": 115.48028325999985,
+  "finished": "2026-12-02T18:47:16.376257+00:00"
+}

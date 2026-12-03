@@ -1,0 +1,49 @@
+{
+  "protocol": "rehabbot-sac-right-arm-original-reset-v1",
+  "purpose": "original-baseline",
+  "paper_target": "SAC component of Figure 4",
+  "planned_training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "environment": "rehabbot/rehab-reach-v0",
+  "algorithm": "SAC",
+  "policy": "MlpPolicy",
+  "network": [
+    256,
+    256
+  ],
+  "device": "cpu",
+  "torch_threads": 1,
+  "seed": 0,
+  "steps": 1000000,
+  "check_only": false,
+  "eval_every": 10000,
+  "evaluation_episodes": 50,
+  "evaluation_episode_seeds": null,
+  "evaluation_deterministic": false,
+  "checkpoint_every": 100000,
+  "execution_check_steps": 2100,
+  "params": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "learning_starts": 100,
+    "batch_size": 256,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "target_entropy": "auto",
+    "target_update_interval": 1,
+    "use_sde": false
+  },
+  "seeding_correction": null,
+  "initialization_seed": 0,
+  "observation_handling": "Original values and space metadata unchanged; known z bound warnings retained.",
+  "evaluation_protocol": "50 stochastic episodes; reset() without an explicit seed, as in the comparison script.",
+  "continuation": "Fresh training; does not resume the earlier 100k pilot."
+}

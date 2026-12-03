@@ -1,0 +1,38 @@
+{
+  "run_id": "sac-learning-check-seed0-20261202-192427-393980",
+  "raw_csv_sha256": "008968d9f44c7023b1a03e3bd011c490048c1d1cddc19dd1008944388ac0dcde",
+  "training_seed": 0,
+  "evaluation_rows": 55,
+  "max_training_steps": 100000,
+  "statistics": "Mean over evaluation episodes from a single training run. No seed confidence interval.",
+  "experiment_config": {
+    "purpose": "intermediate learning/feasibility check, not final reproduction",
+    "environment": "rehabbot/rehab-reach-v0",
+    "algorithm": "SAC",
+    "policy": "MlpPolicy",
+    "device": "cpu",
+    "torch_threads": 1,
+    "evaluation_deterministic": false,
+    "steps": 100000,
+    "eval_every": 10000,
+    "eval_episodes": 5,
+    "seed": 0,
+    "checkpoint_every": 25000,
+    "params": {
+      "learning_rate": 0.0003,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 256,
+      "tau": 0.005,
+      "gamma": 0.99,
+      "train_freq": 1,
+      "gradient_steps": 1,
+      "ent_coef": "auto",
+      "target_entropy": "auto",
+      "target_update_interval": 1,
+      "use_sde": false
+    }
+  },
+  "original_run_git_commit": "03c170591dab528bc17daeca58066acb2ba1ab26",
+  "plot_script_sha256": "b2228996a3b920f4a6414bd76ef52b77e79392fdeb9bb84f1e7f867485d5614f"
+}

@@ -1,0 +1,341 @@
+{
+  "status": "completed",
+  "started": "2026-12-03T12:53:01.920410+00:00",
+  "purpose": "Environment diagnostic only; no model training or performance comparison",
+  "environment": "rehabbot/rehab-reach-v0",
+  "action": "six zeros at every step",
+  "episode_seeds": [
+    100000,
+    100001,
+    100002,
+    100003,
+    100004
+  ],
+  "max_steps_per_episode": 1000,
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/home/anastasia/miniforge3/envs/rehabbot/bin/python",
+  "diagnostic_source_sha256": "64b231b97adc0cc8371f301ff2bf4e9cf188385236901e94a3639364fd3c696f",
+  "versions": {
+    "numpy": "1.26.4",
+    "gymnasium": "0.29.1",
+    "mujoco": "3.2.7",
+    "stable-baselines3": "2.3.0",
+    "torch": "2.14.1"
+  },
+  "git_commit": "ae77b976ad4c5f553f55cdd0db1bcd3f8f3c7433",
+  "git_status": " M rehabbot/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/rehab_reach_v0.cpython-310.pyc\n?? .vscode/\n?? coursework/check_rehabbot_environment.py\n?? coursework/check_rehabbot_environment.py:Zone.Identifier\n?? coursework/plot_rehabbot_learning.py:Zone.Identifier\n?? coursework/rehabbot_learning_check.py:Zone.Identifier\n?? coursework/rehabbot_pilot.py:Zone.Identifier\n",
+  "environment_source": "/home/anastasia/projects/rehabbot/rehabbot/envs/rehab_reach_v0.py",
+  "environment_source_sha256_before": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+  "episodes": [
+    {
+      "episode_seed": 100000,
+      "mass_index": 3,
+      "trajectory_index": 0,
+      "steps": 1000,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "episode_seed": 100001,
+      "mass_index": 1,
+      "trajectory_index": 1,
+      "steps": 1000,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "episode_seed": 100002,
+      "mass_index": 2,
+      "trajectory_index": 1,
+      "steps": 1000,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "episode_seed": 100003,
+      "mass_index": 4,
+      "trajectory_index": 1,
+      "steps": 1000,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "episode_seed": 100004,
+      "mass_index": 2,
+      "trajectory_index": 0,
+      "steps": 1000,
+      "terminated": false,
+      "truncated": true
+    }
+  ],
+  "observation_samples_checked": 5005,
+  "observation_ranges": [
+    {
+      "index": 0,
+      "name": "target robot joint 1",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.678600013256073,
+      "outside_count": 0
+    },
+    {
+      "index": 1,
+      "name": "target robot joint 2",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.5246000289916992,
+      "outside_count": 0
+    },
+    {
+      "index": 2,
+      "name": "target robot joint 3",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": -0.15399999916553497,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 3,
+      "name": "target robot joint 4",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 4,
+      "name": "target robot joint 5",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 5,
+      "name": "target robot joint 6",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 6,
+      "name": "target end-effector x (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": 0.4384826123714447,
+      "observed_max": 0.796999990940094,
+      "outside_count": 0
+    },
+    {
+      "index": 7,
+      "name": "target end-effector y (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": -0.3659999966621399,
+      "observed_max": 0.04183318838477135,
+      "outside_count": 0
+    },
+    {
+      "index": 8,
+      "name": "target end-effector z (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": 0.9649480581283569,
+      "observed_max": 1.3743131160736084,
+      "outside_count": 2002
+    },
+    {
+      "index": 9,
+      "name": "current robot joint 1",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.038957126438617706,
+      "outside_count": 0
+    },
+    {
+      "index": 10,
+      "name": "current robot joint 2",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.04002794623374939,
+      "outside_count": 0
+    },
+    {
+      "index": 11,
+      "name": "current robot joint 3",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.020373646169900894,
+      "outside_count": 0
+    },
+    {
+      "index": 12,
+      "name": "current robot joint 4",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.17382827401161194,
+      "outside_count": 0
+    },
+    {
+      "index": 13,
+      "name": "current robot joint 5",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": -0.19843511283397675,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 14,
+      "name": "current robot joint 6",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": -5.759649138781242e-05,
+      "observed_max": 0.0005177234997972846,
+      "outside_count": 0
+    },
+    {
+      "index": 15,
+      "name": "current end-effector x (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": 0.0,
+      "observed_max": 0.796999990940094,
+      "outside_count": 0
+    },
+    {
+      "index": 16,
+      "name": "current end-effector y (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": -0.3659999966621399,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 17,
+      "name": "current end-effector z (m)",
+      "lower": -1.0,
+      "upper": 1.0,
+      "observed_min": 0.0,
+      "observed_max": 1.312999963760376,
+      "outside_count": 5000
+    },
+    {
+      "index": 18,
+      "name": "human arm joint 1",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": -0.1930413693189621,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 19,
+      "name": "human arm joint 2",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": 0.0,
+      "observed_max": 0.9836161136627197,
+      "outside_count": 0
+    },
+    {
+      "index": 20,
+      "name": "human arm joint 3",
+      "lower": -6.2831854820251465,
+      "upper": 6.2831854820251465,
+      "observed_min": -2.2776973247528076,
+      "observed_max": 0.0,
+      "outside_count": 0
+    },
+    {
+      "index": 21,
+      "name": "mass index",
+      "lower": 0.0,
+      "upper": 4.0,
+      "observed_min": 1.0,
+      "observed_max": 4.0,
+      "outside_count": 0
+    },
+    {
+      "index": 22,
+      "name": "trajectory index",
+      "lower": 0.0,
+      "upper": 1.0,
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "outside_count": 0
+    }
+  ],
+  "first_outside_sample_per_entry": [
+    {
+      "index": 8,
+      "name": "target end-effector z (m)",
+      "case": 0,
+      "step": 0,
+      "value": 1.312999963760376,
+      "lower": -1.0,
+      "upper": 1.0
+    },
+    {
+      "index": 17,
+      "name": "current end-effector z (m)",
+      "case": 0,
+      "step": 1,
+      "value": 1.312999963760376,
+      "lower": -1.0,
+      "upper": 1.0
+    }
+  ],
+  "nonfinite_observations": [],
+  "seed_checks": {
+    "same_reset_seed_with_different_python_states": [
+      {
+        "python_seed": 0,
+        "reset_seed": 123,
+        "mass_index": 3,
+        "trajectory_index": 1
+      },
+      {
+        "python_seed": 1,
+        "reset_seed": 123,
+        "mass_index": 4,
+        "trajectory_index": 0
+      }
+    ],
+    "exercise_changed_with_python_state": true,
+    "numpy_samples_after_unseeded_reset": [
+      [
+        0.007305865426195934,
+        0.496441256638556,
+        0.6916191637066932
+      ],
+      [
+        0.7228229480522849,
+        0.4252958072894647,
+        0.95978969701229
+      ]
+    ],
+    "numpy_streams_differ": true
+  },
+  "limitations": [
+    "Zero actions cover only sampled states, not every reachable state.",
+    "Seeding probes diagnose reset behaviour; they do not prove training determinism."
+  ],
+  "environment_source_sha256_after": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+  "environment_source_unchanged": true,
+  "finished": "2026-12-03T12:53:10.148200+00:00",
+  "wall_clock_seconds": 8.229139295995992
+}

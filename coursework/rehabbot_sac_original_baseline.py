@@ -5,7 +5,9 @@ Save in coursework/ and run from the repository:
 
 This command performs ONE 2,100-step execution check, then starts a fresh
 1M-step SAC run. --check-only stops after the short check. Run initialization
-seeds 0, 1, 2, 3, 4 separately for the five-run SAC component of Figure 4.
+seeds 0, 10, 50, 100, 200 separately for the five-run SAC component of Figure 4.
+Seed plan amended on 2026-12-04 to the user's chosen values before the remaining
+runs. The completed seed 0 run is retained; no result was discarded.
 
 No seed-handling correction: original reset() is called unchanged, including
 its global NumPy reseeding and Python-random task selection. The seed passed
@@ -192,7 +194,7 @@ def make_plot(out, evaluations, seed, random_mean):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--seed', type=int, choices=range(5), default=0)
+    parser.add_argument('--seed', type=int, choices=[0, 10, 50, 100, 200], default=0)
     parser.add_argument('--steps', type=int, default=1000000)
     parser.add_argument('--check-only', action='store_true')
     args = parser.parse_args()
@@ -207,7 +209,8 @@ def main():
     out.mkdir(parents=True, exist_ok=False)
     checkpoint_dir = Path.home() / 'rehabbot-checkpoints' / out.name
     config = dict(protocol='rehabbot-sac-right-arm-original-reset-v1', purpose=kind,
-                  paper_target='SAC component of Figure 4', planned_training_seeds=list(range(5)),
+                  paper_target='SAC component of Figure 4', planned_training_seeds=[0, 10, 50, 100, 200],
+                  seed_plan_note='2026-12-04: completed seed 0 retained; user chose remaining IDs 10, 50, 100, 200 before their runs.',
                   environment=ENV_ID, algorithm='SAC', policy='MlpPolicy', network=[256, 256],
                   device='cpu', torch_threads=1, **vars(args), eval_every=EVAL_EVERY,
                   evaluation_episodes=EVAL_EPISODES, evaluation_episode_seeds=None,

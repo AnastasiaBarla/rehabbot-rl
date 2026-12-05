@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "initialization_seed": 12345,
+  "training_steps": 2100,
+  "seconds": 23.88263294698845,
+  "scope": "Execution check only; identical reruns are not guaranteed by the original reset."
+}

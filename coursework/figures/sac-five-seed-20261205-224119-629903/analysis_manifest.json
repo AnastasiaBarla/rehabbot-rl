@@ -1,0 +1,77 @@
+{
+  "training_seeds": [
+    0,
+    10,
+    50,
+    100,
+    200
+  ],
+  "included_runs": {
+    "0": "sac-original-baseline-seed0-20261203-132428-709149",
+    "10": "sac-original-baseline-seed10-20261204-165137-106404",
+    "100": "sac-original-baseline-seed100-20261205-125133-844089",
+    "200": "sac-original-baseline-seed200-20261205-181319-391755",
+    "50": "sac-original-baseline-seed50-20261205-053539-289903"
+  },
+  "excluded_incomplete_runs": [
+    {
+      "run_id": "sac-original-baseline-seed100-20261205-085906-335068",
+      "seed": 100,
+      "recorded_status": "running",
+      "reason": "Incomplete record; a recorded running status may be stale after shutdown."
+    }
+  ],
+  "source_sha256": {
+    "0": {
+      "config.json": "17bdfa6219efe6981674477ed304ec8fdf32c4805fd8540ec7cb6458e5736668",
+      "metadata.json": "89abec4e51a6593ea712c67c24168e563db3fd2e623ccb739d84d320f9ea3f90",
+      "evaluations.csv": "1a2e50ee336d5b5b5ccb669c0237dd4e43e49005f5190fc8d992d00b6bce94cd"
+    },
+    "10": {
+      "config.json": "a31a41a567fa39df3949679ae034d8c49cde8afcaa1c4dc591d665fa4e6fd512",
+      "metadata.json": "596a3d3d4193219dd6fd04a22ffe9cfe1fed2daac938d13b29747f65f5f06cd9",
+      "evaluations.csv": "6cb7a47e34c8bbac6e0cd4a908067b7bfe7c6466285dbaf628f0b30b2eb2321a"
+    },
+    "100": {
+      "config.json": "bfb11106c4daf61b4b42e74b7e454be779189e9d50e75964534b13ed291ecd49",
+      "metadata.json": "d225cb1c61351e118250cb91cf50d293403c1f772e7b811a269c1abaf3358cc5",
+      "evaluations.csv": "739911be527180cdc9b2ca441d333c30e9fd81c0211d79822cbbaa1cccef54de"
+    },
+    "200": {
+      "config.json": "bc8dfe2cfae570a453868b5649749c28864c5579ed490eee6b172ea3eb91ce42",
+      "metadata.json": "8a509e1f6709ff6e512d929d748e6c74fac9c2e98164c57e89831b653131618a",
+      "evaluations.csv": "37a85e0fcb92381e6755439a40a1943e29fa2cbd19b5ddb55540ef592b6e2d19"
+    },
+    "50": {
+      "config.json": "9ea4a9db60ad489b414fb855458517247b7e0ba3e602b67118145182cc921171",
+      "metadata.json": "351fe37e101fad2f290a7eea31489b9ab4cd55f3b344f76377ec650f74c73e4a",
+      "evaluations.csv": "6d1e395f4323428775ffcd2b68da963b94d1d277c7b4606b72220fc8d7fb930b"
+    }
+  },
+  "local_checkpoint_inventory": {
+    "0": {
+      "model_count": 10,
+      "missing_files": []
+    },
+    "10": {
+      "model_count": 10,
+      "missing_files": []
+    },
+    "100": {
+      "model_count": 10,
+      "missing_files": []
+    },
+    "200": {
+      "model_count": 10,
+      "missing_files": []
+    },
+    "50": {
+      "model_count": 10,
+      "missing_files": []
+    }
+  },
+  "plot_script_sha256": "5a6194fa2f8408c1a537ddf5484f70acd18eb4f0b60f3ea32e309ca7a0268bfe",
+  "band": "sample SD across five per-policy episode means; not a confidence interval",
+  "smoothing": "none",
+  "limitation": "Original resets retained; numerical seed labels do not guarantee exact reruns."
+}

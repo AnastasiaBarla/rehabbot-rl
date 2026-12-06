@@ -1,0 +1,131 @@
+{
+  "status": "completed",
+  "run_id": "sac-three-action-pilot-seed12345-20261206-155204-113532",
+  "protocol": "rehabbot-sac-three-action-v1",
+  "started": "2026-12-06T15:52:04.294713+00:00",
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "executable": "/home/anastasia/miniforge3/envs/rehabbot/bin/python",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.14.1",
+    "gymnasium": "0.29.1",
+    "mujoco": "3.2.7",
+    "stable-baselines3": "2.3.0"
+  },
+  "original_file_hashes": {
+    "rehabbot/envs/rehab_reach_v0.py": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+    "rehabbot/envs/__init__.py": "4d6042b6efacfaa757e93b4aedc626f8c62db7f014624f7686db25749a243818",
+    "rehabbot/envs/xml_files/assets/base_0.obj": "9a3b21f1524baef6af8a52d7af90b6e94b79f7e3c2b04a0f6581f74d22291b0b",
+    "rehabbot/envs/xml_files/assets/base_1.obj": "cf7d54691a2c1eeda280955ebd6bd83c2dbecfc46fb53c10198f05d107511b50",
+    "rehabbot/envs/xml_files/assets/forearm_0.obj": "64c049a55149c2ab355594d52302b53d3e34da3677ceaa1917c427cde7743146",
+    "rehabbot/envs/xml_files/assets/forearm_1.obj": "a96fe203015cf532b193f414cd01268c7c36795e51a837dd33afd122334f81f2",
+    "rehabbot/envs/xml_files/assets/forearm_2.obj": "05b436505fc595aeab26675590c2b56b88a65b2d52d6352096fed9f07cb4c4ca",
+    "rehabbot/envs/xml_files/assets/forearm_3.obj": "fa31af19cfad7a765b62e8a2d5931cb014b88de84195a7850b4e5ee902112e9a",
+    "rehabbot/envs/xml_files/assets/shoulder_0.obj": "477387a7e7312782a6040484a3c2c2fcee33f40109f419076e31b6f6e1692c68",
+    "rehabbot/envs/xml_files/assets/shoulder_1.obj": "8537bba02804640ddf6e260f79fe66e895b3229ed3d44298a95e8e027eb5d435",
+    "rehabbot/envs/xml_files/assets/shoulder_2.obj": "291714518416bb8f0bafbf123867db011ecbf5146a05245ca5893ee8c57d4e21",
+    "rehabbot/envs/xml_files/assets/upperarm_0.obj": "14143d4f1175a7dbacc8e2f2f98f1cac5a2b2e238cd46cd03654d31f2610eb53",
+    "rehabbot/envs/xml_files/assets/upperarm_1.obj": "272899e927f4a32b7c25e34560ec70654c0346cc8ed1c616c0555f3f53b32d14",
+    "rehabbot/envs/xml_files/assets/upperarm_2.obj": "86c05350d60eb0e7e28a81b544267478b7db997baba41cef19088ebbeffecfa1",
+    "rehabbot/envs/xml_files/assets/upperarm_3.obj": "b257dab441e6fab64ea03b4b87029d8a96554ad1a513cce944d56acba0ad948a",
+    "rehabbot/envs/xml_files/assets/wrist1_0.obj": "7ef0c59b5c5d56a9902435c9a058b27d2a38c85fe2bae02d00a9284dd1f4d519",
+    "rehabbot/envs/xml_files/assets/wrist1_1.obj": "ee6d5c562e6becef94109b0543329080d285d1aef521a01ed98e18a5bf1e8684",
+    "rehabbot/envs/xml_files/assets/wrist1_2.obj": "88c66dc64f15391287147d50add37729a3f41dadd80b1f859cf2cb6d45daf32a",
+    "rehabbot/envs/xml_files/assets/wrist2_0.obj": "2ac2e2e39d8f7005bc3b3ab26cd61634be2e14930074615da5318b9ee7c569a8",
+    "rehabbot/envs/xml_files/assets/wrist2_1.obj": "a721d06dc61d3b3a8ec58c035c9e3358ed30d6991a72e077d8abf3c3c203b633",
+    "rehabbot/envs/xml_files/assets/wrist2_2.obj": "6df4335c8bd5e881fda2c224f770115ffe9ddd0cd321ebe3c0a4a310796f0987",
+    "rehabbot/envs/xml_files/assets/wrist3.obj": "0e51748f9c93bd66604360a5cf7e2e8a6e754550be64076333ff4fc19ec90c61",
+    "rehabbot/envs/xml_files/human_UR5E2.xml": "c1a88cc3bf2620334f0e479698c87ca90064d55ed28f990978a6a479c5456afe",
+    "rehabbot/envs/xml_files/human_UR5E2_2arm.xml": "85af52ae5d4923e3dfab43c318f7c1c3e8d3343c050495209bc8c2f7dcfd3277",
+    "rehabbot/envs/xml_files/humanoid2.xml": "ea3d553e35964ed0c708c34f30db1a2d8c539d0bf34ab01f29e872bced13cdb1",
+    "rehabbot/envs/xml_files/humanoid_CMU.xml": "57a9768faea64600eb85377f01d7105b12d04cf46caf9d66bc595617e221a904",
+    "rehabbot/envs/xml_files/humanoid_UR5E.xml": "ddb39592bff012e5d2e616dce7f3045b12b8e55b0c9dbccf345deff839800a77",
+    "rehabbot/envs/xml_files/humanoid_UR5E2.xml": "75651a9c7a7476e7569abdb8ca7a7326190eb44738ed78d293aa5ce74e977813",
+    "rehabbot/envs/xml_files/humanoid_UR5E_ly.xml": "8bbb7ff53db8dd570e166b285baa088a8c64915e2aae6858fc3d31713a09b649",
+    "rehabbot/envs/xml_files/materials.xml": "5f1279351cd6e7f83fa4a2e733558ffb297ad19f9bd4e757bdaec6e7d36a777c",
+    "rehabbot/envs/xml_files/scene.xml": "c1e83ed94af6f64b3dcde9151eb38c15863889053b0564f4f99b4cc83d24125d",
+    "rehabbot/envs/xml_files/skybox.xml": "aca91949b9cdd02da7a6fe1de972a410f668cbb07e90d93db93f68e70cf156c6",
+    "rehabbot/envs/xml_files/ur5e.xml": "5f319b88fbf09ced028e2940d46845beb778cf20d23639dcd349d4aedc5493d0",
+    "rehabbot/envs/xml_files/visual.xml": "a5024b7390d1c705a4e9d7f4db8c8c5384fb7d1d93bf15b7e54c884e3cb8f3d3"
+  },
+  "checkpoint_directory": "/home/anastasia/rehabbot-checkpoints/sac-three-action-pilot-seed12345-20261206-155204-113532",
+  "runner_sha256": "1dc9f6026326f202340886d334b4c960c4b5ae41f6acba0b5b1d9f2e912493d9",
+  "baseline_helper_sha256": "bd6418f422417d71952dcc0bd0016e518730a51fc1c823b34f6d71880b14c1fb",
+  "evaluations": [
+    {
+      "training_steps": 10000,
+      "mean_return": -355.73358447927336,
+      "sd_across_episodes": 291.6648445925605,
+      "successful_episodes": 0,
+      "episodes": 50,
+      "mean_targets_reached": 0.92
+    },
+    {
+      "training_steps": 20000,
+      "mean_return": -630.1027082040804,
+      "sd_across_episodes": 376.7655714384172,
+      "successful_episodes": 0,
+      "episodes": 50,
+      "mean_targets_reached": 0.58
+    }
+  ],
+  "checkpoints": [
+    {
+      "training_steps": 20000,
+      "model": "/home/anastasia/rehabbot-checkpoints/sac-three-action-pilot-seed12345-20261206-155204-113532/model_step_20000.zip",
+      "final": true,
+      "replay_buffer": "/home/anastasia/rehabbot-checkpoints/sac-three-action-pilot-seed12345-20261206-155204-113532/replay_buffer_final.pkl"
+    }
+  ],
+  "limitations": [
+    "Original reset(None) NumPy reseeding and Python-random task selection retained; exact reruns are not guaranteed.",
+    "Automatic target entropy changes from -6 to -3 with the action dimension.",
+    "Known original observation-space bound warnings retained without clipping.",
+    "Online evaluation is stochastic and unbalanced, as in the baseline. Common balanced evaluation is a later analysis.",
+    "Only final checkpoint has a matching replay buffer; no interrupted-run resume implemented."
+  ],
+  "cpu_model": "AMD Ryzen AI 7 450 w/ Radeon 860M",
+  "git_commit": "ed93b7c6754a9c9d3e88f6872199e1443ba04649",
+  "git_status": "M rehabbot/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/__init__.cpython-310.pyc\n M rehabbot/envs/__pycache__/rehab_reach_v0.cpython-310.pyc\n?? .vscode/\n?? coursework/__pycache__/\n?? coursework/check_rehabbot_environment.py:Zone.Identifier\n?? coursework/finish_rehabbot_reproduction.py:Zone.Identifier\n?? coursework/plot_rehabbot_learning.py:Zone.Identifier\n?? coursework/rehabbot_learning_check.py:Zone.Identifier\n?? coursework/rehabbot_pilot.py:Zone.Identifier\n?? coursework/rehabbot_sac_action_study.py\n?? coursework/rehabbot_sac_action_study.py:Zone.Identifier\n?? coursework/rehabbot_sac_original_baseline.py:Zone.Identifier\n?? coursework/runs/action-interface-check-20261206-155149-043636/\n?? coursework/runs/sac-three-action-pilot-seed12345-20261206-155204-113532/",
+  "architecture": {
+    "action_dimension": 3,
+    "observation_dimension": 23,
+    "actor_mean_outputs": 3,
+    "actor_log_std_outputs": 3,
+    "critic_inputs": 26,
+    "target_entropy": -3.0,
+    "actor_parameters": 73478,
+    "critic_parameters": 145922
+  },
+  "actual_training_steps": 20000,
+  "main_training_seconds": 265.252898671999,
+  "serialization_check": {
+    "passed": true,
+    "deterministic_action_max_error": 0.0,
+    "replay_entries": 20000
+  },
+  "reload_evaluation": {
+    "training_steps": 20000,
+    "mean_return": -598.390446400246,
+    "sd_across_episodes": 333.77061279951937,
+    "successful_episodes": 0,
+    "episodes": 50,
+    "mean_targets_reached": 0.62
+  },
+  "training_completed": true,
+  "gradient_updates": 19900,
+  "finite_diagnostics": [
+    "train/actor_loss",
+    "train/critic_loss",
+    "train/ent_coef",
+    "train/ent_coef_loss"
+  ],
+  "plot_status": "completed",
+  "finished": "2026-12-06T15:57:22.010529+00:00",
+  "wall_clock_seconds": 327.4685674020002,
+  "evaluation_seconds": 60.941941850003786,
+  "checkpoint_seconds": 0.4564288649999071,
+  "original_files_unchanged": true
+}

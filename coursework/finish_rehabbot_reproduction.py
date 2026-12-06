@@ -15,6 +15,7 @@ import math
 from pathlib import Path
 import statistics
 import sys
+import threading
 import time
 
 SEEDS = (0, 10, 50, 100, 200)
@@ -189,6 +190,17 @@ def make_summary(coursework, chosen, excluded):
     print('Open that folder in VS Code, or cd into it and run: explorer.exe .')
 
 
+def close_and_wait_for_viewer(env, viewer_threads):
+    """Keep model/data alive until this viewer's Python workers have exited.
+
+    MuJoCo 3.2.7 launches a daemon render thread on Linux. close() requests
+    exit; joining its workers prevents GLFW/Python teardown racing cleanup.
+    """
+    env.close()
+    for worker in viewer_threads:
+        worker.join()
+
+
 def show_policy(chosen, seed, episodes, fps, deterministic):
     import gymnasium as gym
     import torch
@@ -201,7 +213,12 @@ def show_policy(chosen, seed, episodes, fps, deterministic):
         raise FileNotFoundError(f'Saved model is missing: {path}')
     torch.set_num_threads(1)
     model = SAC.load(str(path), device='cpu')
+    # Model loading is complete before identifying threads started by the GUI.
+    threads_before = set(threading.enumerate())
     env = gym.make('rehabbot/rehab-reach-v0', render_mode='human')
+    viewer_threads = [worker for worker in threading.enumerate()
+                      if worker not in threads_before
+                      and worker is not threading.current_thread()]
     print(f'Viewing YOUR saved seed {seed} policy: {folder.name}; no training.')
     print('Close the MuJoCo window or press Ctrl+C in the terminal to stop.')
     print(f'Stochastic actions: {not deterministic}. This display is not an extra benchmark result.')
@@ -224,7 +241,8 @@ def show_policy(chosen, seed, episodes, fps, deterministic):
             if not base.viewer.is_running():
                 break
     finally:
-        env.close()
+        close_and_wait_for_viewer(env, viewer_threads)
+    print('Viewer closed; display worker threads finished.')
 
 
 def main():

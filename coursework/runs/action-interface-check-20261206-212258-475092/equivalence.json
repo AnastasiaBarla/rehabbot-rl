@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "scope": "Physical-equivalence check, not benchmark data",
+  "physics_atol": 1e-09,
+  "observation_atol": 1e-06,
+  "rtol": 0,
+  "cases": [
+    {
+      "exercise": 0,
+      "mass": 0,
+      "reset_seed": 400013,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 0,
+      "mass": 1,
+      "reset_seed": 400019,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 0,
+      "mass": 2,
+      "reset_seed": 400001,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 0,
+      "mass": 3,
+      "reset_seed": 400000,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 0,
+      "mass": 4,
+      "reset_seed": 400002,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 1,
+      "mass": 0,
+      "reset_seed": 400003,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 1,
+      "mass": 1,
+      "reset_seed": 400004,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 1,
+      "mass": 2,
+      "reset_seed": 400039,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 1,
+      "mass": 3,
+      "reset_seed": 400023,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    },
+    {
+      "exercise": 1,
+      "mass": 4,
+      "reset_seed": 400005,
+      "steps": 160,
+      "max_physics_error": 0.0,
+      "max_observation_error": 0.0,
+      "max_reward_error": 0.0
+    }
+  ],
+  "invalid_actions_rejected": true,
+  "note": "Agreement for these controlled cases supports the source audit; not a proof for every possible trajectory."
+}

@@ -1,0 +1,84 @@
+{
+  "protocol": "rehabbot-sac-three-action-v1",
+  "purpose": "contribution-main",
+  "initialization_seed": 10,
+  "seed": 10,
+  "steps": 1000000,
+  "planned_seeds": [
+    0,
+    10,
+    50,
+    100,
+    200
+  ],
+  "pilot_excluded_from_results": false,
+  "fresh_training": true,
+  "environment": "rehabbot/rehab-reach-v0",
+  "action_dimension": 3,
+  "original_action_dimension": 6,
+  "observation_dimension": 23,
+  "policy": "MlpPolicy",
+  "network": [
+    256,
+    256
+  ],
+  "device": "cpu",
+  "torch_threads": 1,
+  "params": {
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "learning_starts": 100,
+    "batch_size": 256,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "target_entropy": "auto",
+    "target_update_interval": 1,
+    "use_sde": false
+  },
+  "resolved_target_entropy": -3.0,
+  "baseline_target_entropy": -6.0,
+  "eval_every": 10000,
+  "evaluation_episodes": 50,
+  "evaluation_deterministic": false,
+  "evaluation_episode_seeds": null,
+  "checkpoint_every": 100000,
+  "original_resets_unchanged": true,
+  "preflight": {
+    "physical_checks": "/home/anastasia/projects/rehabbot/coursework/runs/action-interface-check-20261206-212258-475092",
+    "technical_pilot": "/home/anastasia/projects/rehabbot/coursework/runs/sac-three-action-pilot-seed12345-20261206-155204-113532"
+  },
+  "baseline_controls": {
+    "0": {
+      "run_id": "sac-original-baseline-seed0-20261203-132428-709149",
+      "metadata_sha256": "89abec4e51a6593ea712c67c24168e563db3fd2e623ccb739d84d320f9ea3f90",
+      "config_sha256": "17bdfa6219efe6981674477ed304ec8fdf32c4805fd8540ec7cb6458e5736668"
+    },
+    "10": {
+      "run_id": "sac-original-baseline-seed10-20261204-165137-106404",
+      "metadata_sha256": "596a3d3d4193219dd6fd04a22ffe9cfe1fed2daac938d13b29747f65f5f06cd9",
+      "config_sha256": "a31a41a567fa39df3949679ae034d8c49cde8afcaa1c4dc591d665fa4e6fd512"
+    },
+    "100": {
+      "run_id": "sac-original-baseline-seed100-20261205-125133-844089",
+      "metadata_sha256": "d225cb1c61351e118250cb91cf50d293403c1f772e7b811a269c1abaf3358cc5",
+      "config_sha256": "bfb11106c4daf61b4b42e74b7e454be779189e9d50e75964534b13ed291ecd49"
+    },
+    "200": {
+      "run_id": "sac-original-baseline-seed200-20261205-181319-391755",
+      "metadata_sha256": "8a509e1f6709ff6e512d929d748e6c74fac9c2e98164c57e89831b653131618a",
+      "config_sha256": "bc8dfe2cfae570a453868b5649749c28864c5579ed490eee6b172ea3eb91ce42"
+    },
+    "50": {
+      "run_id": "sac-original-baseline-seed50-20261205-053539-289903",
+      "metadata_sha256": "351fe37e101fad2f290a7eea31489b9ab4cd55f3b344f76377ec650f74c73e4a",
+      "config_sha256": "9ea4a9db60ad489b414fb855458517247b7e0ba3e602b67118145182cc921171"
+    }
+  },
+  "primary_outcome": "Final 1M-checkpoint full-sequence completion under the later common balanced evaluation.",
+  "working_hypothesis": "Three-command mean completion exceeds six-command mean by at least 5 percentage points.",
+  "common_evaluation_plan": "Later: 100 stochastic attempts per policy/checkpoint, ten per exercise/mass combination; same suite for both conditions.",
+  "interpretation": "Practical three-command SAC variant with automatic entropy, not an entropy-controlled ablation."
+}

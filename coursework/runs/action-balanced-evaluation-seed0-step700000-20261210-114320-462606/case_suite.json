@@ -1,0 +1,912 @@
+{
+  "protocol": "rehabbot-balanced-action-evaluation-v1",
+  "repeats_per_exercise_mass": 10,
+  "episodes_per_policy": 100,
+  "action_selection": "stochastic: deterministic=False",
+  "fresh_environment_per_attempt": true,
+  "observation_clipping": false,
+  "source_sha256": "78638e0facc17df6f57b5d6a63269cff180ef38c9bb19218fbd0d0840040a95a",
+  "cases": [
+    {
+      "case_id": "e0-l0-r01",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 1,
+      "python_reset_seed": 700005,
+      "numpy_reset_seed": 400000000,
+      "torch_action_seed": 800000000
+    },
+    {
+      "case_id": "e0-l0-r02",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 2,
+      "python_reset_seed": 700012,
+      "numpy_reset_seed": 400000001,
+      "torch_action_seed": 800000001
+    },
+    {
+      "case_id": "e0-l0-r03",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 3,
+      "python_reset_seed": 700014,
+      "numpy_reset_seed": 400000002,
+      "torch_action_seed": 800000002
+    },
+    {
+      "case_id": "e0-l0-r04",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 4,
+      "python_reset_seed": 700017,
+      "numpy_reset_seed": 400000003,
+      "torch_action_seed": 800000003
+    },
+    {
+      "case_id": "e0-l0-r05",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 5,
+      "python_reset_seed": 700021,
+      "numpy_reset_seed": 400000004,
+      "torch_action_seed": 800000004
+    },
+    {
+      "case_id": "e0-l0-r06",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 6,
+      "python_reset_seed": 700034,
+      "numpy_reset_seed": 400000005,
+      "torch_action_seed": 800000005
+    },
+    {
+      "case_id": "e0-l0-r07",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 7,
+      "python_reset_seed": 700082,
+      "numpy_reset_seed": 400000006,
+      "torch_action_seed": 800000006
+    },
+    {
+      "case_id": "e0-l0-r08",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 8,
+      "python_reset_seed": 700090,
+      "numpy_reset_seed": 400000007,
+      "torch_action_seed": 800000007
+    },
+    {
+      "case_id": "e0-l0-r09",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 9,
+      "python_reset_seed": 700092,
+      "numpy_reset_seed": 400000008,
+      "torch_action_seed": 800000008
+    },
+    {
+      "case_id": "e0-l0-r10",
+      "exercise": 0,
+      "mass_category": 0,
+      "repeat": 10,
+      "python_reset_seed": 700129,
+      "numpy_reset_seed": 400000009,
+      "torch_action_seed": 800000009
+    },
+    {
+      "case_id": "e0-l1-r01",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 1,
+      "python_reset_seed": 700004,
+      "numpy_reset_seed": 400000010,
+      "torch_action_seed": 800000010
+    },
+    {
+      "case_id": "e0-l1-r02",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 2,
+      "python_reset_seed": 700010,
+      "numpy_reset_seed": 400000011,
+      "torch_action_seed": 800000011
+    },
+    {
+      "case_id": "e0-l1-r03",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 3,
+      "python_reset_seed": 700011,
+      "numpy_reset_seed": 400000012,
+      "torch_action_seed": 800000012
+    },
+    {
+      "case_id": "e0-l1-r04",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 4,
+      "python_reset_seed": 700019,
+      "numpy_reset_seed": 400000013,
+      "torch_action_seed": 800000013
+    },
+    {
+      "case_id": "e0-l1-r05",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 5,
+      "python_reset_seed": 700023,
+      "numpy_reset_seed": 400000014,
+      "torch_action_seed": 800000014
+    },
+    {
+      "case_id": "e0-l1-r06",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 6,
+      "python_reset_seed": 700042,
+      "numpy_reset_seed": 400000015,
+      "torch_action_seed": 800000015
+    },
+    {
+      "case_id": "e0-l1-r07",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 7,
+      "python_reset_seed": 700050,
+      "numpy_reset_seed": 400000016,
+      "torch_action_seed": 800000016
+    },
+    {
+      "case_id": "e0-l1-r08",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 8,
+      "python_reset_seed": 700057,
+      "numpy_reset_seed": 400000017,
+      "torch_action_seed": 800000017
+    },
+    {
+      "case_id": "e0-l1-r09",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 9,
+      "python_reset_seed": 700058,
+      "numpy_reset_seed": 400000018,
+      "torch_action_seed": 800000018
+    },
+    {
+      "case_id": "e0-l1-r10",
+      "exercise": 0,
+      "mass_category": 1,
+      "repeat": 10,
+      "python_reset_seed": 700067,
+      "numpy_reset_seed": 400000019,
+      "torch_action_seed": 800000019
+    },
+    {
+      "case_id": "e0-l2-r01",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 1,
+      "python_reset_seed": 700003,
+      "numpy_reset_seed": 400000020,
+      "torch_action_seed": 800000020
+    },
+    {
+      "case_id": "e0-l2-r02",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 2,
+      "python_reset_seed": 700022,
+      "numpy_reset_seed": 400000021,
+      "torch_action_seed": 800000021
+    },
+    {
+      "case_id": "e0-l2-r03",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 3,
+      "python_reset_seed": 700025,
+      "numpy_reset_seed": 400000022,
+      "torch_action_seed": 800000022
+    },
+    {
+      "case_id": "e0-l2-r04",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 4,
+      "python_reset_seed": 700049,
+      "numpy_reset_seed": 400000023,
+      "torch_action_seed": 800000023
+    },
+    {
+      "case_id": "e0-l2-r05",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 5,
+      "python_reset_seed": 700051,
+      "numpy_reset_seed": 400000024,
+      "torch_action_seed": 800000024
+    },
+    {
+      "case_id": "e0-l2-r06",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 6,
+      "python_reset_seed": 700059,
+      "numpy_reset_seed": 400000025,
+      "torch_action_seed": 800000025
+    },
+    {
+      "case_id": "e0-l2-r07",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 7,
+      "python_reset_seed": 700076,
+      "numpy_reset_seed": 400000026,
+      "torch_action_seed": 800000026
+    },
+    {
+      "case_id": "e0-l2-r08",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 8,
+      "python_reset_seed": 700086,
+      "numpy_reset_seed": 400000027,
+      "torch_action_seed": 800000027
+    },
+    {
+      "case_id": "e0-l2-r09",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 9,
+      "python_reset_seed": 700097,
+      "numpy_reset_seed": 400000028,
+      "torch_action_seed": 800000028
+    },
+    {
+      "case_id": "e0-l2-r10",
+      "exercise": 0,
+      "mass_category": 2,
+      "repeat": 10,
+      "python_reset_seed": 700105,
+      "numpy_reset_seed": 400000029,
+      "torch_action_seed": 800000029
+    },
+    {
+      "case_id": "e0-l3-r01",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 1,
+      "python_reset_seed": 700006,
+      "numpy_reset_seed": 400000030,
+      "torch_action_seed": 800000030
+    },
+    {
+      "case_id": "e0-l3-r02",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 2,
+      "python_reset_seed": 700018,
+      "numpy_reset_seed": 400000031,
+      "torch_action_seed": 800000031
+    },
+    {
+      "case_id": "e0-l3-r03",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 3,
+      "python_reset_seed": 700035,
+      "numpy_reset_seed": 400000032,
+      "torch_action_seed": 800000032
+    },
+    {
+      "case_id": "e0-l3-r04",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 4,
+      "python_reset_seed": 700041,
+      "numpy_reset_seed": 400000033,
+      "torch_action_seed": 800000033
+    },
+    {
+      "case_id": "e0-l3-r05",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 5,
+      "python_reset_seed": 700043,
+      "numpy_reset_seed": 400000034,
+      "torch_action_seed": 800000034
+    },
+    {
+      "case_id": "e0-l3-r06",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 6,
+      "python_reset_seed": 700045,
+      "numpy_reset_seed": 400000035,
+      "torch_action_seed": 800000035
+    },
+    {
+      "case_id": "e0-l3-r07",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 7,
+      "python_reset_seed": 700052,
+      "numpy_reset_seed": 400000036,
+      "torch_action_seed": 800000036
+    },
+    {
+      "case_id": "e0-l3-r08",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 8,
+      "python_reset_seed": 700062,
+      "numpy_reset_seed": 400000037,
+      "torch_action_seed": 800000037
+    },
+    {
+      "case_id": "e0-l3-r09",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 9,
+      "python_reset_seed": 700064,
+      "numpy_reset_seed": 400000038,
+      "torch_action_seed": 800000038
+    },
+    {
+      "case_id": "e0-l3-r10",
+      "exercise": 0,
+      "mass_category": 3,
+      "repeat": 10,
+      "python_reset_seed": 700065,
+      "numpy_reset_seed": 400000039,
+      "torch_action_seed": 800000039
+    },
+    {
+      "case_id": "e0-l4-r01",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 1,
+      "python_reset_seed": 700009,
+      "numpy_reset_seed": 400000040,
+      "torch_action_seed": 800000040
+    },
+    {
+      "case_id": "e0-l4-r02",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 2,
+      "python_reset_seed": 700013,
+      "numpy_reset_seed": 400000041,
+      "torch_action_seed": 800000041
+    },
+    {
+      "case_id": "e0-l4-r03",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 3,
+      "python_reset_seed": 700024,
+      "numpy_reset_seed": 400000042,
+      "torch_action_seed": 800000042
+    },
+    {
+      "case_id": "e0-l4-r04",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 4,
+      "python_reset_seed": 700027,
+      "numpy_reset_seed": 400000043,
+      "torch_action_seed": 800000043
+    },
+    {
+      "case_id": "e0-l4-r05",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 5,
+      "python_reset_seed": 700033,
+      "numpy_reset_seed": 400000044,
+      "torch_action_seed": 800000044
+    },
+    {
+      "case_id": "e0-l4-r06",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 6,
+      "python_reset_seed": 700044,
+      "numpy_reset_seed": 400000045,
+      "torch_action_seed": 800000045
+    },
+    {
+      "case_id": "e0-l4-r07",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 7,
+      "python_reset_seed": 700047,
+      "numpy_reset_seed": 400000046,
+      "torch_action_seed": 800000046
+    },
+    {
+      "case_id": "e0-l4-r08",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 8,
+      "python_reset_seed": 700048,
+      "numpy_reset_seed": 400000047,
+      "torch_action_seed": 800000047
+    },
+    {
+      "case_id": "e0-l4-r09",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 9,
+      "python_reset_seed": 700068,
+      "numpy_reset_seed": 400000048,
+      "torch_action_seed": 800000048
+    },
+    {
+      "case_id": "e0-l4-r10",
+      "exercise": 0,
+      "mass_category": 4,
+      "repeat": 10,
+      "python_reset_seed": 700083,
+      "numpy_reset_seed": 400000049,
+      "torch_action_seed": 800000049
+    },
+    {
+      "case_id": "e1-l0-r01",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 1,
+      "python_reset_seed": 700015,
+      "numpy_reset_seed": 400000050,
+      "torch_action_seed": 800000050
+    },
+    {
+      "case_id": "e1-l0-r02",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 2,
+      "python_reset_seed": 700016,
+      "numpy_reset_seed": 400000051,
+      "torch_action_seed": 800000051
+    },
+    {
+      "case_id": "e1-l0-r03",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 3,
+      "python_reset_seed": 700036,
+      "numpy_reset_seed": 400000052,
+      "torch_action_seed": 800000052
+    },
+    {
+      "case_id": "e1-l0-r04",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 4,
+      "python_reset_seed": 700055,
+      "numpy_reset_seed": 400000053,
+      "torch_action_seed": 800000053
+    },
+    {
+      "case_id": "e1-l0-r05",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 5,
+      "python_reset_seed": 700063,
+      "numpy_reset_seed": 400000054,
+      "torch_action_seed": 800000054
+    },
+    {
+      "case_id": "e1-l0-r06",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 6,
+      "python_reset_seed": 700069,
+      "numpy_reset_seed": 400000055,
+      "torch_action_seed": 800000055
+    },
+    {
+      "case_id": "e1-l0-r07",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 7,
+      "python_reset_seed": 700074,
+      "numpy_reset_seed": 400000056,
+      "torch_action_seed": 800000056
+    },
+    {
+      "case_id": "e1-l0-r08",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 8,
+      "python_reset_seed": 700085,
+      "numpy_reset_seed": 400000057,
+      "torch_action_seed": 800000057
+    },
+    {
+      "case_id": "e1-l0-r09",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 9,
+      "python_reset_seed": 700088,
+      "numpy_reset_seed": 400000058,
+      "torch_action_seed": 800000058
+    },
+    {
+      "case_id": "e1-l0-r10",
+      "exercise": 1,
+      "mass_category": 0,
+      "repeat": 10,
+      "python_reset_seed": 700110,
+      "numpy_reset_seed": 400000059,
+      "torch_action_seed": 800000059
+    },
+    {
+      "case_id": "e1-l1-r01",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 1,
+      "python_reset_seed": 700000,
+      "numpy_reset_seed": 400000060,
+      "torch_action_seed": 800000060
+    },
+    {
+      "case_id": "e1-l1-r02",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 2,
+      "python_reset_seed": 700002,
+      "numpy_reset_seed": 400000061,
+      "torch_action_seed": 800000061
+    },
+    {
+      "case_id": "e1-l1-r03",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 3,
+      "python_reset_seed": 700008,
+      "numpy_reset_seed": 400000062,
+      "torch_action_seed": 800000062
+    },
+    {
+      "case_id": "e1-l1-r04",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 4,
+      "python_reset_seed": 700020,
+      "numpy_reset_seed": 400000063,
+      "torch_action_seed": 800000063
+    },
+    {
+      "case_id": "e1-l1-r05",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 5,
+      "python_reset_seed": 700029,
+      "numpy_reset_seed": 400000064,
+      "torch_action_seed": 800000064
+    },
+    {
+      "case_id": "e1-l1-r06",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 6,
+      "python_reset_seed": 700061,
+      "numpy_reset_seed": 400000065,
+      "torch_action_seed": 800000065
+    },
+    {
+      "case_id": "e1-l1-r07",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 7,
+      "python_reset_seed": 700081,
+      "numpy_reset_seed": 400000066,
+      "torch_action_seed": 800000066
+    },
+    {
+      "case_id": "e1-l1-r08",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 8,
+      "python_reset_seed": 700089,
+      "numpy_reset_seed": 400000067,
+      "torch_action_seed": 800000067
+    },
+    {
+      "case_id": "e1-l1-r09",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 9,
+      "python_reset_seed": 700099,
+      "numpy_reset_seed": 400000068,
+      "torch_action_seed": 800000068
+    },
+    {
+      "case_id": "e1-l1-r10",
+      "exercise": 1,
+      "mass_category": 1,
+      "repeat": 10,
+      "python_reset_seed": 700101,
+      "numpy_reset_seed": 400000069,
+      "torch_action_seed": 800000069
+    },
+    {
+      "case_id": "e1-l2-r01",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 1,
+      "python_reset_seed": 700026,
+      "numpy_reset_seed": 400000070,
+      "torch_action_seed": 800000070
+    },
+    {
+      "case_id": "e1-l2-r02",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 2,
+      "python_reset_seed": 700031,
+      "numpy_reset_seed": 400000071,
+      "torch_action_seed": 800000071
+    },
+    {
+      "case_id": "e1-l2-r03",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 3,
+      "python_reset_seed": 700032,
+      "numpy_reset_seed": 400000072,
+      "torch_action_seed": 800000072
+    },
+    {
+      "case_id": "e1-l2-r04",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 4,
+      "python_reset_seed": 700038,
+      "numpy_reset_seed": 400000073,
+      "torch_action_seed": 800000073
+    },
+    {
+      "case_id": "e1-l2-r05",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 5,
+      "python_reset_seed": 700039,
+      "numpy_reset_seed": 400000074,
+      "torch_action_seed": 800000074
+    },
+    {
+      "case_id": "e1-l2-r06",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 6,
+      "python_reset_seed": 700053,
+      "numpy_reset_seed": 400000075,
+      "torch_action_seed": 800000075
+    },
+    {
+      "case_id": "e1-l2-r07",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 7,
+      "python_reset_seed": 700054,
+      "numpy_reset_seed": 400000076,
+      "torch_action_seed": 800000076
+    },
+    {
+      "case_id": "e1-l2-r08",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 8,
+      "python_reset_seed": 700060,
+      "numpy_reset_seed": 400000077,
+      "torch_action_seed": 800000077
+    },
+    {
+      "case_id": "e1-l2-r09",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 9,
+      "python_reset_seed": 700079,
+      "numpy_reset_seed": 400000078,
+      "torch_action_seed": 800000078
+    },
+    {
+      "case_id": "e1-l2-r10",
+      "exercise": 1,
+      "mass_category": 2,
+      "repeat": 10,
+      "python_reset_seed": 700080,
+      "numpy_reset_seed": 400000079,
+      "torch_action_seed": 800000079
+    },
+    {
+      "case_id": "e1-l3-r01",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 1,
+      "python_reset_seed": 700001,
+      "numpy_reset_seed": 400000080,
+      "torch_action_seed": 800000080
+    },
+    {
+      "case_id": "e1-l3-r02",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 2,
+      "python_reset_seed": 700028,
+      "numpy_reset_seed": 400000081,
+      "torch_action_seed": 800000081
+    },
+    {
+      "case_id": "e1-l3-r03",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 3,
+      "python_reset_seed": 700037,
+      "numpy_reset_seed": 400000082,
+      "torch_action_seed": 800000082
+    },
+    {
+      "case_id": "e1-l3-r04",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 4,
+      "python_reset_seed": 700056,
+      "numpy_reset_seed": 400000083,
+      "torch_action_seed": 800000083
+    },
+    {
+      "case_id": "e1-l3-r05",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 5,
+      "python_reset_seed": 700066,
+      "numpy_reset_seed": 400000084,
+      "torch_action_seed": 800000084
+    },
+    {
+      "case_id": "e1-l3-r06",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 6,
+      "python_reset_seed": 700073,
+      "numpy_reset_seed": 400000085,
+      "torch_action_seed": 800000085
+    },
+    {
+      "case_id": "e1-l3-r07",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 7,
+      "python_reset_seed": 700077,
+      "numpy_reset_seed": 400000086,
+      "torch_action_seed": 800000086
+    },
+    {
+      "case_id": "e1-l3-r08",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 8,
+      "python_reset_seed": 700078,
+      "numpy_reset_seed": 400000087,
+      "torch_action_seed": 800000087
+    },
+    {
+      "case_id": "e1-l3-r09",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 9,
+      "python_reset_seed": 700084,
+      "numpy_reset_seed": 400000088,
+      "torch_action_seed": 800000088
+    },
+    {
+      "case_id": "e1-l3-r10",
+      "exercise": 1,
+      "mass_category": 3,
+      "repeat": 10,
+      "python_reset_seed": 700087,
+      "numpy_reset_seed": 400000089,
+      "torch_action_seed": 800000089
+    },
+    {
+      "case_id": "e1-l4-r01",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 1,
+      "python_reset_seed": 700007,
+      "numpy_reset_seed": 400000090,
+      "torch_action_seed": 800000090
+    },
+    {
+      "case_id": "e1-l4-r02",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 2,
+      "python_reset_seed": 700030,
+      "numpy_reset_seed": 400000091,
+      "torch_action_seed": 800000091
+    },
+    {
+      "case_id": "e1-l4-r03",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 3,
+      "python_reset_seed": 700040,
+      "numpy_reset_seed": 400000092,
+      "torch_action_seed": 800000092
+    },
+    {
+      "case_id": "e1-l4-r04",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 4,
+      "python_reset_seed": 700046,
+      "numpy_reset_seed": 400000093,
+      "torch_action_seed": 800000093
+    },
+    {
+      "case_id": "e1-l4-r05",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 5,
+      "python_reset_seed": 700070,
+      "numpy_reset_seed": 400000094,
+      "torch_action_seed": 800000094
+    },
+    {
+      "case_id": "e1-l4-r06",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 6,
+      "python_reset_seed": 700071,
+      "numpy_reset_seed": 400000095,
+      "torch_action_seed": 800000095
+    },
+    {
+      "case_id": "e1-l4-r07",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 7,
+      "python_reset_seed": 700109,
+      "numpy_reset_seed": 400000096,
+      "torch_action_seed": 800000096
+    },
+    {
+      "case_id": "e1-l4-r08",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 8,
+      "python_reset_seed": 700119,
+      "numpy_reset_seed": 400000097,
+      "torch_action_seed": 800000097
+    },
+    {
+      "case_id": "e1-l4-r09",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 9,
+      "python_reset_seed": 700122,
+      "numpy_reset_seed": 400000098,
+      "torch_action_seed": 800000098
+    },
+    {
+      "case_id": "e1-l4-r10",
+      "exercise": 1,
+      "mass_category": 4,
+      "repeat": 10,
+      "python_reset_seed": 700130,
+      "numpy_reset_seed": 400000099,
+      "torch_action_seed": 800000099
+    }
+  ],
+  "note": "Same case seeds for both policies; different dimensions need not consume identical action noise."
+}

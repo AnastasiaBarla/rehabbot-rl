@@ -1,0 +1,3 @@
+condition,training_seed,checkpoint_steps,attempts,completions,completion_percent,mean_return,sd_return_across_attempts,mean_targets,mean_episode_steps
+six-command,50,300000,100,0,0.0,-191.88684016362325,80.8314563921538,2.44,1000.0
+three-command,50,300000,100,0,0.0,-188.66660489949737,70.7427156076963,3.43,1000.0

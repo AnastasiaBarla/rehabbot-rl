@@ -1,0 +1,34 @@
+{
+  "training_seed": 10,
+  "checkpoint_steps": 900000,
+  "results": [
+    {
+      "condition": "six-command",
+      "training_seed": 10,
+      "checkpoint_steps": 900000,
+      "attempts": 100,
+      "completions": 53,
+      "completion_percent": 53.0,
+      "mean_return": -0.7353629695270459,
+      "sd_return_across_attempts": 97.20883646938103,
+      "mean_targets": 8.88,
+      "mean_episode_steps": 801.69
+    },
+    {
+      "condition": "three-command",
+      "training_seed": 10,
+      "checkpoint_steps": 900000,
+      "attempts": 100,
+      "completions": 30,
+      "completion_percent": 30.0,
+      "mean_return": -68.88378666452707,
+      "sd_return_across_attempts": 124.72368170258893,
+      "mean_targets": 6.28,
+      "mean_episode_steps": 912.43
+    }
+  ],
+  "matched_initial_states": true,
+  "completion_difference_percentage_points": -23.0,
+  "independent_trained_policies_per_condition": 1,
+  "note": "Episode replicates do not increase the number of independent training seeds. No seed-level confidence interval or superiority claim is computed."
+}
